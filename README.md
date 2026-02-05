@@ -151,6 +151,13 @@ GET /
   ]
 }  
  ```
+## 🎯 Learning Outcomes
+- Handling POST requests in Express.js
+- Parsing request body using middleware
+- Validating input with express-validator
+- Secure INSERT queries using PostgreSQL
+- Real-world backend API structure
+  
 ## 👨‍💻 Author
 
 - Kumlesh Kurre
