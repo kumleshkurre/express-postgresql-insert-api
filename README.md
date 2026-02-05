@@ -7,8 +7,8 @@ This project focuses on **POST APIs**, **body validation**, and **secure databas
 ---
 
 ## 📂 Project Structure
-```
-express-postgresql-insert-api
+```js
+Express-postgresql-insert-api
 │
 ├── db.js # PostgreSQL connection pool
 ├── insert.js # Express server & API routes
@@ -16,7 +16,7 @@ express-postgresql-insert-api
 └── README.md
 ```
 ## ⚙️ Configure the PostgreSQL connection pool (`db.js`)
-```
+```js
 const { Pool } = require('pg');
 const pool = new Pool({
    user: 'your_username',
@@ -31,7 +31,7 @@ const pool = new Pool({
 ```
 ## Create Your Express Server
 Create a file: insert.js
-```
+```js
 // insert.js
 const express = require('express');
 const { body, validationResult } = require('express-validator');
@@ -102,25 +102,25 @@ app.post('/addemployeById', [
 ```
 ## 🚀 API Endpoints
 ### 🔹 Test API
-```
+```js
 GET /
 ```
 #### Response:
-```
+```js
 <h1>EXPRESS JS API</h1>
 ```
 ### 🔹 Add Employee (Without Validation)
 - POST /addemploye
 
 #### Request Body:
-```
+```js
 {
   "mobile": "9876543210",
   "name": "Rahul"
 }
 ```
 #### Response:
-```
+```js
 {
   "status": "200",
   "message": "Save success"
@@ -130,7 +130,7 @@ GET /
 - POST /addemployeById
 
 #### Request Body:
-```
+```js
 {
   "mobile": "9876543210",
   "name": "Amit"
@@ -140,7 +140,7 @@ GET /
 - mobile must not be empty
 - name must not be empty
 - Error Response Example:
-```
+```js
 {
   "errors": [
     {
