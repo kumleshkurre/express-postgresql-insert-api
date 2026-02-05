@@ -11,7 +11,7 @@ This project focuses on **POST APIs**, **body validation**, and **secure databas
 express-postgresql-insert-api
 │
 ├── db.js # PostgreSQL connection pool
-├── index.js # Express server & API routes
+├── insert.js # Express server & API routes
 ├── package.json
 └── README.md
 ```
@@ -30,9 +30,9 @@ const pool = new Pool({
   module.exports = pool;
 ```
 ## Create Your Express Server
-Create a file: index.js
+Create a file: insert.js
 ```
-// index.js
+// insert.js
 const express = require('express');
 const { body, validationResult } = require('express-validator');
 const pool = require('./db');
